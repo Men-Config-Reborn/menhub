@@ -1,12 +1,342 @@
---[[
- .____                  ________ ___.    _____                           __                
- |    |    __ _______   \_____  \\_ |___/ ____\_ __  ______ ____ _____ _/  |_  ___________ 
- |    |   |  |  \__  \   /   |   \| __ \   __\  |  \/  ___// ___\\__  \\   __\/  _ \_  __ \
- |    |___|  |  // __ \_/    |    \ \_\ \  | |  |  /\___ \\  \___ / __ \|  | (  <_> )  | \/
- |_______ \____/(____  /\_______  /___  /__| |____//____  >\___  >____  /__|  \____/|__|   
-         \/          \/         \/    \/                \/     \/     \/                   
-          \_Welcome to LuaObfuscator.com   (Alpha 0.10.9) ~  Much Love, Ferib 
+-- obfed by using chatgpt
 
-]]--
+local function N(s,k)
+    local n = 0
+    for i = 1,#s do
+        n = n*10 + (tonumber(s:sub(i,i))-k-i*3)%10
+    end
+    return n
+end
 
-local v0=tonumber;local v1=string.byte;local v2=string.char;local v3=string.sub;local v4=string.gsub;local v5=string.rep;local v6=table.concat;local v7=table.insert;local v8=math.ldexp;local v9=getfenv or function() return _ENV;end ;local v10=setmetatable;local v11=pcall;local v12=select;local v13=unpack or table.unpack ;local v14=tonumber;local function v15(v16,v17,...) local v18=1;local v19;v16=v4(v3(v16,5),"..",function(v30) if (v1(v30,2)==81) then v19=v0(v3(v30,1,1));return "";else local v89=0;local v90;while true do if (v89==0) then v90=v2(v0(v30,16));if v19 then local v121=0;local v122;while true do if (v121==1) then return v122;end if (v121==0) then v122=v5(v90,v19);v19=nil;v121=1;end end else return v90;end break;end end end end);local function v20(v31,v32,v33) if v33 then local v91=(v31/((5 -3)^(v32-1)))%((5 -(3 + 0))^(((v33-((1 -0) -0)) -(v32-(2 -(1066 -(68 + 997))))) + (620 -(555 + 64)))) ;return v91-(v91%(932 -(857 + (1344 -(226 + 1044))))) ;else local v92=568 -((2004 -(1523 + 114)) + 201) ;local v93;while true do if (v92==(927 -(214 + 713))) then v93=((4 -3) + 1)^(v32-(1 + 0)) ;return (((v31%(v93 + v93))>=v93) and (878 -(282 + 595))) or 0 ;end end end end local function v21() local v34=v1(v16,v18,v18);v18=v18 + 1 ;return v34;end local function v22() local v35=0;local v36;local v37;while true do if (v35==(117 -(32 + 85))) then v36,v37=v1(v16,v18,v18 + 2 + 0 );v18=v18 + 2 ;v35=1 + (180 -(67 + 113)) ;end if (v35==1) then return (v37 * (1213 -(892 + 65))) + v36 ;end end end local function v23() local v38=0 + 0 ;local v39;local v40;local v41;local v42;while true do if (v38==(0 -0)) then v39,v40,v41,v42=v1(v16,v18,v18 + 3 + 0 );v18=v18 + (15 -11) ;v38=1;end if (v38==(953 -(802 + 150))) then return (v42 * (45169940 -28392724)) + (v41 * (118879 -(54340 -(915 + 82)))) + (v40 * (187 + 69)) + v39 ;end end end local function v24() local v43=v23();local v44=v23();local v45=2 -1 ;local v46=(v20(v44,1 + 0 ,20) * ((2 -0)^((388 + 831) -(1069 + 118)))) + v43 ;local v47=v20(v44,47 -26 ,67 -36 );local v48=((v20(v44,6 + 26 )==(1 -0)) and  -1) or (1 + 0) ;if (v47==0) then if (v46==(791 -(368 + 423))) then return v48 * (0 -0) ;else v47=(16 + 3) -((782 -(201 + 571)) + 8) ;v45=0 -0 ;end elseif (v47==(2489 -(416 + (108 -82)))) then return ((v46==(0 -(0 + 0))) and (v48 * (((3 -2) + 0)/(0 -0)))) or (v48 * NaN) ;end return v8(v48,v47-(1461 -(145 + 293)) ) * (v45 + (v46/((432 -(44 + (1524 -(116 + 1022))))^(1538 -(998 + 488))))) ;end local function v25(v49) local v50=(1080 -(1020 + 60)) -(1423 -(630 + 793)) ;local v51;local v52;while true do if (v50==(860 -(814 + 45))) then v51=v3(v16,v18,(v18 + v49) -1 );v18=v18 + v49 ;v50=2;end if (v50==3) then return v6(v52);end if ((0 -0)==v50) then v51=nil;if  not v49 then v49=v23();if (v49==((0 -0) + 0)) then return "";end end v50=1 + 0 ;end if (v50==2) then v52={};for v111=886 -(261 + 624) , #v51 do v52[v111]=v2(v1(v3(v51,v111,v111)));end v50=4 -1 ;end end end local v26=v23;local function v27(...) return {...},v12("#",...);end local function v28() local v53=(function() return function(v94,v95,v96,v97,v98,v99,v100,v101,v102) local v103=(function() return 0;end)();local v94=(function() return;end)();local v95=(function() return;end)();while true do if (v103~=0) then else local v117=(function() return 0;end)();while true do if (v117~=(0 -0)) then else v94=(function() return 0 -0 ;end)();v95=(function() return nil;end)();v117=(function() return 1;end)();end if (v117==1) then v103=(function() return 1825 -(1195 + 629) ;end)();break;end end end if ((1 -0)==v103) then local v118=(function() return 241 -(187 + 54) ;end)();while true do if ((780 -(162 + 618))~=v118) then else while true do if (0==v94) then v95=(function() return v96();end)();if (v97(v95, #"}", #"}")==(0 + 0)) then local v128=(function() return 0;end)();local v129=(function() return;end)();local v130=(function() return;end)();local v131=(function() return;end)();local v132=(function() return;end)();while true do if (v128==(0 + 0)) then v129=(function() return 0 -0 ;end)();v130=(function() return nil;end)();v128=(function() return 1;end)();end if (v128~=(2 -0)) then else while true do if (v129~=2) then else local v231=(function() return 0;end)();while true do if (v231~=1) then else v129=(function() return  #"xxx";end)();break;end if (v231==0) then if (v97(v131, #"{", #"}")~= #",") then else v132[1 + 1 ]=(function() return v98[v132[2]];end)();end if (v97(v131,1638 -(1373 + 263) ,1002 -(451 + 549) )~= #"\\") then else v132[ #"19("]=(function() return v98[v132[ #"19("]];end)();end v231=(function() return 1 + 0 ;end)();end end end if (v129~= #">") then else local v232=(function() return 0;end)();local v233=(function() return;end)();while true do if (v232==(0 -0)) then v233=(function() return 0 -0 ;end)();while true do if (v233==0) then v132=(function() return {v99(),v99(),nil,nil};end)();if (v130==0) then local v429=(function() return 0;end)();local v430=(function() return;end)();while true do if (v429==0) then v430=(function() return 1384 -(746 + 638) ;end)();while true do if (v430==(0 + 0)) then v132[ #"gha"]=(function() return v99();end)();v132[ #"0313"]=(function() return v99();end)();break;end end break;end end elseif (v130== #"|") then v132[ #"gha"]=(function() return v100();end)();elseif (v130==(2 -0)) then v132[ #"xxx"]=(function() return v100() -(2^16) ;end)();elseif (v130== #"-19") then local v442=(function() return 341 -(218 + 123) ;end)();local v443=(function() return;end)();while true do if (0==v442) then v443=(function() return 0;end)();while true do if (v443==0) then v132[ #"xxx"]=(function() return v100() -((1583 -(1535 + 46))^(16 + 0)) ;end)();v132[ #"asd1"]=(function() return v99();end)();break;end end break;end end end v233=(function() return 1;end)();end if ((1 + 0)==v233) then v129=(function() return 562 -(306 + 254) ;end)();break;end end break;end end end if (v129==0) then local v234=(function() return 0 + 0 ;end)();local v235=(function() return;end)();while true do if (v234==(0 -0)) then v235=(function() return 1467 -(899 + 568) ;end)();while true do if (v235~=1) then else v129=(function() return  #"<";end)();break;end if (v235~=(0 + 0)) then else v130=(function() return v97(v95,4 -2 , #"-19");end)();v131=(function() return v97(v95, #"asd1",609 -(268 + 335) );end)();v235=(function() return 291 -(60 + 230) ;end)();end end break;end end end if (v129== #"xxx") then if (v97(v131, #"91(", #"-19")== #"/") then v132[ #"asd1"]=(function() return v98[v132[ #"xnxx"]];end)();end v101[v102]=(function() return v132;end)();break;end end break;end if (v128==(573 -(426 + 146))) then local v134=(function() return 0 + 0 ;end)();local v135=(function() return;end)();while true do if (v134~=0) then else v135=(function() return 0;end)();while true do if (v135==(1456 -(282 + 1174))) then v131=(function() return nil;end)();v132=(function() return nil;end)();v135=(function() return 812 -(569 + 242) ;end)();end if (v135==(2 -1)) then v128=(function() return 1 + 1 ;end)();break;end end break;end end end end end break;end end return v94,v95,v96,v97,v98,v99,v100,v101,v102;end end end end end;end)();local v54=(function() return function(v104,v105,v106) local v107=(function() return 1024 -(706 + 318) ;end)();local v108=(function() return;end)();while true do if ((1251 -(721 + 530))==v107) then v108=(function() return 1271 -(945 + 326) ;end)();while true do if (v108==(0 -0)) then local v126=(function() return 0;end)();local v127=(function() return;end)();while true do if ((0 + 0)~=v126) then else v127=(function() return 0;end)();while true do if ((700 -(271 + 429))==v127) then v104[v105-#"|" ]=(function() return v106();end)();return v104,v105,v106;end end break;end end end end break;end end end;end)();local v55=(function() return {};end)();local v56=(function() return {};end)();local v57=(function() return {};end)();local v58=(function() return {v55,v56,nil,v57};end)();local v59=(function() return v23();end)();local v60=(function() return {};end)();for v68= #"<",v59 do local v69=(function() return 0;end)();local v70=(function() return;end)();local v71=(function() return;end)();local v72=(function() return;end)();while true do if (v69==(1501 -(1408 + 92))) then v72=(function() return nil;end)();while true do if (v70==(1087 -(461 + 625))) then if (v71== #":") then v72=(function() return v21()~=(1288 -(993 + 295)) ;end)();elseif (v71==(1 + 1)) then v72=(function() return v24();end)();elseif (v71~= #"19(") then else v72=(function() return v25();end)();end v60[v68]=(function() return v72;end)();break;end if ((1171 -(418 + 753))~=v70) then else local v124=(function() return 0;end)();local v125=(function() return;end)();while true do if ((0 + 0)==v124) then v125=(function() return 0;end)();while true do if (v125==0) then v71=(function() return v21();end)();v72=(function() return nil;end)();v125=(function() return 1 + 0 ;end)();end if (v125==1) then v70=(function() return 1 + 0 ;end)();break;end end break;end end end end break;end if (v69==0) then v70=(function() return 0;end)();v71=(function() return nil;end)();v69=(function() return 1 + 0 ;end)();end end end v58[ #"91("]=(function() return v21();end)();for v73= #"{",v23() do FlatIdent_7FAC9,Descriptor,v21,v20,v60,v22,v23,v55,v73=(function() return v53(FlatIdent_7FAC9,Descriptor,v21,v20,v60,v22,v23,v55,v73);end)();end for v74= #"{",v23() do v56,v74,v28=(function() return v54(v56,v74,v28);end)();end return v58;end local function v29(v62,v63,v64) local v65=v62[530 -(406 + (431 -308)) ];local v66=v62[(5108 -3337) -(1749 + 20) ];local v67=v62[3];return function(...) local v75=v65;local v76=v66;local v77=v67;local v78=v27;local v79=1 + 0 ;local v80= -(1323 -(1249 + 73));local v81={};local v82={...};local v83=v12("#",...) -(1 + 0) ;local v84={};local v85={};for v109=1145 -((1440 -974) + (1927 -(111 + 1137))) ,v83 do if (v109>=v77) then v81[v109-v77 ]=v82[v109 + (159 -(91 + 67)) ];else v85[v109]=v82[v109 + 1 ];end end local v86=(v83-v77) + (2 -1) ;local v87;local v88;while true do local v110=0;while true do if ((4671>2674) and (v110==1)) then if (v88<=((348 -231) -76)) then if (v88<=(1920 -(106 + 1794))) then if ((v88<=9) or (3696<3327)) then if (v88<=(2 + 2)) then if (v88<=(1 + 0)) then if (v88==(0 -(0 + 0))) then v85[v87[5 -3 ]]=v64[v87[3]];else local v138=0;local v139;while true do if (v138==(114 -(4 + 110))) then v139=v87[586 -((580 -(423 + 100)) + 527) ];do return v85[v139](v13(v85,v139 + (1428 -(1 + 40 + 1386)) ,v87[3]));end break;end end end elseif (v88<=2) then local v140=v87[105 -(17 + 86) ];local v141=v85[v87[3 + 0 ]];v85[v140 + (1 -0) ]=v141;v85[v140]=v141[v87[11 -7 ]];elseif (v88==(169 -(122 + 44))) then v79=v87[5 -(5 -3) ];elseif (v85[v87[(4 + 2) -4 ]] or (4542==2970)) then v79=v79 + 1 + 0 ;else v79=v87[(772 -(326 + 445)) + 2 ];end elseif (v88<=((47 -36) -5)) then if (v88==5) then local v145=v87[67 -(30 + 35) ];local v146=v85[v145 + 2 + 0 ];local v147=v85[v145] + v146 ;v85[v145]=v147;if ((252<=1977) and (v146>(1257 -(1043 + 214)))) then if ((v147<=v85[v145 + 1 ]) or (1436==3775)) then v79=v87[11 -8 ];v85[v145 + 3 ]=v147;end elseif (v147>=v85[v145 + (1213 -(323 + 889)) ]) then local v365=0 -0 ;while true do if (v365==(580 -(361 + 219))) then v79=v87[3];v85[v145 + (6 -3) ]=v147;break;end end end else local v149=0;local v150;local v151;local v152;while true do if (v149==1) then v152=320 -(53 + 267) ;for v366=v150,v87[1 + 3 ] do v152=v152 + (414 -(15 + 398)) ;v85[v366]=v151[v152];end break;end if ((v149==(982 -(18 + 964))) or (1618<930)) then v150=v87[7 -5 ];v151={v85[v150](v85[v150 + 1 ])};v149=1 + 0 ;end end end elseif ((4723>4153) and (v88<=(5 + 2))) then for v209=v87[4 -2 ],v87[853 -(20 + 830) ] do v85[v209]=nil;end elseif (v88==(7 + 1)) then local v238=v76[v87[129 -(116 + 10) ]];local v239;local v240={};v239=v10({},{__index=function(v320,v321) local v322=0 + 0 ;local v323;while true do if (v322==(738 -(542 + 196))) then v323=v240[v321];return v323[1 -0 ][v323[1 + 1 ]];end end end,__newindex=function(v324,v325,v326) local v327=v240[v325];v327[1 + 0 ][v327[2]]=v326;end});for v329=1 + 0 ,v87[10 -6 ] do v79=v79 + (2 -1) ;local v330=v75[v79];if (v330[1]==49) then v240[v329-1 ]={v85,v330[11 -8 ]};else v240[v329-1 ]={v63,v330[380 -(142 + 235) ]};end v84[ #v84 + 1 ]=v240;end v85[v87[9 -7 ]]=v29(v238,v239,v64);elseif (v85[v87[1 + 1 ]] or (3654>=4654)) then v79=v79 + (978 -(553 + 424)) ;else v79=v87[3];end elseif (v88<=(26 -12)) then if ((951<=1496) and (v88<=(10 + 1))) then if (v88==10) then v85[v87[2 + (0 -0) ]]=v87[2 + 1 ]~=(0 + 0) ;v79=v79 + 1 ;else v85[v87[2 + 0 ]]=v64[v87[3]];end elseif ((v88<=12) or (1736==571)) then local v156=v87[(2 + 2) -2 ];do return v13(v85,v156,v156 + v87[3] );end elseif ((v88>13) or (896>4769)) then local v242=v87[5 -3 ];local v243={};for v332=(3 -1) -1 , #v84 do local v333=v84[v332];for v370=0, #v333 do local v371=v333[v370];local v372=v371[1 + 0 ];local v373=v371[2];if (((v372==v85) and (v373>=v242)) or (1045<=1020)) then v243[v373]=v372[v373];v371[4 -3 ]=v243;end end end elseif (v87[755 -(239 + 514) ]==v85[v87[7 -3 ]]) then v79=v79 + 1 + 0 ;else v79=v87[3];end elseif (v88<=(1346 -(797 + 532))) then if ((v88<=15) or (1160<=328)) then local v157=v85[v87[3 + 1 ]];if ((3808>2924) and  not v157) then v79=v79 + 1 + 0 ;else v85[v87[4 -2 ]]=v157;v79=v87[(3017 -(1293 + 519)) -(373 + 829) ];end elseif (v88>(747 -(476 + (520 -265)))) then if  not v85[v87[1132 -(369 + 761) ]] then v79=v79 + 1 + 0 ;else v79=v87[3];end else local v246=v87[2 -0 ];local v247=v85[v246];local v248=v85[v246 + (3 -1) ];if (v248>0) then if ((3891<4919) and (v247>v85[v246 + (239 -(64 + (453 -279))) ])) then v79=v87[1 + 2 ];else v85[v246 + (3 -0) ]=v247;end elseif ((v247<v85[v246 + (337 -(144 + 192)) ]) or (2234<=1502)) then v79=v87[219 -(42 + 174) ];else v85[v246 + 3 + 0 ]=v247;end end elseif ((v88<=18) or (2512<432)) then if (v85[v87[2 + 0 ]]~=v87[2 + 2 ]) then v79=v79 + (1505 -(363 + 1141)) ;else v79=v87[3];end elseif (v88>(1599 -((2261 -1078) + 397))) then local v250=v87[5 -3 ];do return v85[v250](v13(v85,v250 + 1 + 0 ,v87[3 + (0 -0) ]));end else v85[v87[1977 -((4506 -2593) + 62) ]]=v87[2 + 1 ]~=((0 + 0) -0) ;v79=v79 + (1934 -(565 + 1368)) ;end elseif (v88<=((23 + 89) -82)) then if ((v88<=(1686 -(1477 + (427 -243)))) or (1848==865)) then if (v88<=(29 -7)) then if (v88==(20 + 1)) then local v158=856 -(564 + 292) ;local v159;while true do if (v158==0) then v159=v85[v87[6 -2 ]];if  not v159 then v79=v79 + (2 -1) ;else v85[v87[2]]=v159;v79=v87[(71 + 236) -(244 + 60) ];end break;end end else local v160=v87[2 + 0 + 0 ];v85[v160](v85[v160 + (477 -(41 + 435)) ]);end elseif ((v88<=(1024 -(938 + 63))) or (4682<=4541)) then do return;end elseif ((v88>(19 + 5)) or (3026>=4046)) then local v252=v87[1127 -(936 + 189) ];v85[v252]=v85[v252]();else v85[v87[1 + 1 ]]();end elseif (v88<=27) then if (v88==26) then v85[v87[1615 -(1565 + 48) ]]=v85[v87[2 + 0 + 1 ]];else v85[v87[(2236 -(709 + 387)) -(782 + 356) ]]=v87[270 -(176 + 91) ];end elseif (v88<=(72 -44)) then v85[v87[2 -0 ]]=v29(v76[v87[1095 -((2833 -(673 + 1185)) + 117) ]],nil,v64);elseif ((2008>638) and (v88==(1904 -(157 + 1718)))) then v63[v87[3 + 0 ]]=v85[v87[6 -4 ]];else v85[v87[6 -4 ]]=v87[1021 -((2021 -1324) + 321) ]~=(0 -0) ;end elseif ((1775<=3233) and (v88<=(73 -38))) then if (v88<=((234 -161) -41)) then if (v88==31) then do return;end else local v166=0 + 0 ;local v167;while true do if ((v166==(0 -0)) or (4543==1997)) then v167=v87[2];do return v13(v85,v167,v80);end break;end end end elseif (v88<=(88 -55)) then local v168=1227 -(322 + 905) ;local v169;local v170;while true do if (v168==(611 -(602 + 9))) then v169=v87[1191 -(449 + 740) ];v170=v85[v87[875 -(826 + 46) ]];v168=948 -(245 + 702) ;end if ((v168==1) or (3102<728)) then v85[v169 + 1 ]=v170;v85[v169]=v170[v87[(19 -7) -8 ]];break;end end elseif (v88>(11 + 23)) then v63[v87[1901 -(186 + 74 + 1224 + 414) ]]=v85[v87[442 -(382 + 58) ]];else local v259=v87[6 -4 ];v85[v259]=v85[v259](v85[v259 + 1 + 0 ]);end elseif ((345==345) and (v88<=(78 -(54 -14)))) then if ((v88<=(106 -70)) or (2827<378)) then local v171=1205 -(902 + 303) ;local v172;while true do if (v171==(0 -0)) then v172=v87[4 -(1 + 1) ];v85[v172]=v85[v172](v13(v85,v172 + 1 + 0 ,v87[1693 -((2234 -1113) + (1116 -547)) ]));break;end end elseif ((v88>(251 -(22 + 192))) or (3476<2597)) then do return v85[v87[685 -(483 + 200) ]];end else v85[v87[1465 -(1404 + 59) ]]=v87[3];end elseif ((3079<4794) and (v88<=(106 -67))) then local v173=0 -0 ;local v174;while true do if (v173==(765 -(468 + 297))) then v174=v87[564 -((2214 -(446 + 1434)) + 228) ];v85[v174]=v85[v174]();break;end end elseif (v88==(134 -94)) then local v263=(1283 -(1040 + 243)) -(0 -0) ;local v264;while true do if (v263==(0 -0)) then v264=v87[1 + 1 ];v85[v264]=v85[v264](v13(v85,v264 + (237 -(141 + 95)) ,v87[3 + 0 ]));break;end end else local v265=v87[4 -2 ];local v266={v85[v265]()};local v267=v87[1 + 3 ];local v268=0 -0 ;for v345=v265,v267 do v268=v268 + 1 + 0 ;v85[v345]=v266[v268];end end elseif (v88<=((1964 -(609 + 1322)) + 29)) then if ((4854>4464) and (v88<=(71 -20))) then if (v88<=(28 + 18)) then if (v88<=43) then if (v88==(205 -(92 + 71))) then local v175=v87[1 + 1 ];v85[v175]=v85[v175](v13(v85,v175 + (1 -(454 -(13 + 441))) ,v80));elseif ((v85[v87[767 -(574 + 191) ]]==v87[4 + 0 ]) or (4912==3758)) then v79=v79 + 1 ;else v79=v87[7 -(14 -10) ];end elseif ((126<=3482) and (v88<=(23 + 21))) then local v177=849 -(254 + 595) ;local v178;while true do if (((126 -(55 + 71))==v177) or (2374==4374)) then v178=v87[2 -0 ];do return v13(v85,v178,v80);end break;end end elseif (v88==(1835 -(573 + 1217))) then v85[v87[(13 -8) -3 ]][v87[1 + 2 ]]=v85[v87[5 -1 ]];else local v272=v87[2];v85[v272]=v85[v272](v13(v85,v272 + (940 -(714 + 225)) ,v80));end elseif (v88<=(140 -92)) then if (v88==47) then for v211=v87[2 -0 ],v87[1 + 2 ] do v85[v211]=nil;end elseif ((1575==1575) and  not v85[v87[2 -0 ]]) then v79=v79 + (807 -(118 + 688)) ;else v79=v87[3];end elseif (v88<=49) then v85[v87[50 -(25 + 23) ]]=v85[v87[1 + 2 ]];elseif (v88>(1936 -(927 + 959))) then v85[v87[6 -4 ]]=v29(v76[v87[735 -(16 + 716) ]],nil,v64);else v64[v87[5 -2 ]]=v85[v87[99 -(11 + 86) ]];end elseif ((v88<=(136 -80)) or (2234==1455)) then if (v88<=53) then if (v88>(337 -(175 + 110))) then v79=v87[6 -3 ];elseif (v85[v87[9 -7 ]]==v85[v87[1800 -(503 + 1293) ]]) then v79=v79 + (2 -1) ;else v79=v87[3 + 0 ];end elseif (v88<=(1115 -(810 + 251))) then v85[v87[2 + 0 ]]=v85[v87[1 + 2 ]][v87[4 + (0 -0) ]];elseif (v88==(588 -(43 + 490))) then v85[v87[735 -(711 + 22) ]]={};else v85[v87[7 -5 ]][v87[862 -(240 + 619) ]]=v85[v87[1 + 3 ]];end elseif (v88<=(93 -34)) then if ((v88<=57) or (1067>1779)) then local v184=v87[1 + 1 ];v85[v184](v85[v184 + (1745 -(1344 + 400)) ]);elseif ((2161>=934) and (v88>((18 + 445) -(255 + 150)))) then local v282=v87[7 -5 ];local v283,v284=v78(v85[v282](v13(v85,v282 + 1 ,v87[3 + 0 ])));v80=(v284 + v282) -(1 + 0) ;local v285=0 -0 ;for v349=v282,v80 do local v350=0 -0 ;while true do if (v350==(1739 -(404 + 1335))) then v285=v285 + (407 -(183 + 223)) ;v85[v349]=v283[v285];break;end end end else local v286=v87[2 -0 ];local v287=v87[3 + 1 ];local v288=v286 + 1 + 1 ;local v289={v85[v286](v85[v286 + 1 + 0 ],v85[v288])};for v351=339 -(118 + 220) ,v287 do v85[v288 + v351 ]=v289[v351];end local v290=v289[1 + 0 ];if ((1612==1612) and v290) then local v376=449 -(108 + 341) ;while true do if (v376==0) then v85[v288]=v290;v79=v87[2 + 1 ];break;end end else v79=v79 + (4 -3) ;end end elseif ((4352>=2833) and (v88<=60)) then v85[v87[1495 -(711 + 782) ]][v87[5 -2 ]]=v87[473 -(270 + 199) ];elseif (v88==(20 + 41)) then local v291=v87[1821 -(580 + 1239) ];local v292=v85[v291];local v293=v85[v291 + ((2 + 3) -3) ];if ((v293>(0 + 0)) or (3222<3073)) then if (v292>v85[v291 + 1 + 0 ]) then v79=v87[3];else v85[v291 + 2 + 1 ]=v292;end elseif ((744<=2942) and (v292<v85[v291 + (2 -1) ])) then v79=v87[2 + 1 ];else v85[v291 + (1170 -(645 + 229 + 293)) ]=v292;end else do return v85[v87[1792 -(1010 + 780) ]];end end elseif (v88<=73) then if (v88<=(67 + 0)) then if (v88<=(304 -240)) then if (v88==(184 -121)) then if (v87[2]==v85[v87[1840 -(1045 + 791) ]]) then v79=v79 + (2 -1) ;else v79=v87[3];end else v85[v87[2 -0 ]]=v63[v87[508 -(351 + 154) ]];end elseif (v88<=(1639 -(1281 + 293))) then local v189=v87[268 -(28 + 238) ];v85[v189](v13(v85,v189 + (2 -1) ,v87[1562 -(1381 + 178) ]));elseif (v88>66) then v85[v87[2]]={};else v85[v87[2]]();end elseif ((v88<=(66 + 4)) or (1833<=1322)) then if (v88<=(55 + 13)) then local v190=v87[2];local v191=v85[v190 + 2 ];local v192=v85[v190] + v191 ;v85[v190]=v192;if (v191>(0 + 0)) then if (v192<=v85[v190 + 1 ]) then local v377=0 -0 ;while true do if (v377==(0 + 0)) then v79=v87[3];v85[v190 + (473 -(381 + 89)) ]=v192;break;end end end elseif ((v192>=v85[v190 + 1 + 0 ]) or (3467<=1055)) then local v378=0;while true do if ((3541==3541) and (v378==((0 -0) + 0))) then v79=v87[4 -(1 + 0) ];v85[v190 + (1159 -((1975 -901) + 82)) ]=v192;break;end end end elseif ((v88>69) or (3557>=4003)) then local v296=v87[3 -1 ];local v297=v87[(1183 + 605) -(120 + 94 + 1570) ];local v298=v296 + (1457 -(990 + 335 + 130)) ;local v299={v85[v296](v85[v296 + 1 + 0 ],v85[v298])};for v354=1 + 0 + 0 ,v297 do v85[v298 + v354 ]=v299[v354];end local v300=v299[3 -2 ];if v300 then local v379=1726 -(1668 + 58) ;while true do if ((626 -(512 + 112 + 2))==v379) then v85[v298]=v300;v79=v87[3];break;end end else v79=v79 + (2 -1) ;end else v85[v87[(436 -(153 + 280)) -1 ]]=v85[v87[10 -7 ]][v87[4]];end elseif ((v88<=(34 + 37)) or (657>=1668)) then local v194=v87[2];local v195={v85[v194]()};local v196=v87[4];local v197=0;for v213=v194,v196 do v197=v197 + 1 + 0 ;v85[v213]=v195[v197];end elseif (v88==(242 -(153 + 17))) then local v303=0;local v304;local v305;local v306;local v307;while true do if (v303==(1996 -(109 + 1885))) then for v406=v304,v80 do v307=v307 + (1470 -(1269 + 200)) ;v85[v406]=v305[v307];end break;end if ((v303==(1 -0)) or (1027>3858)) then v80=(v306 + v304) -(816 -(98 + 284 + 433)) ;v307=826 -(802 + 24) ;v303=2;end if (v303==0) then v304=v87[2 -0 ];v305,v306=v78(v85[v304](v13(v85,v304 + (1 -(0 + 0)) ,v87[3])));v303=1 + 0 ;end end else v85[v87[2]][v87[3 + 0 ]]=v87[4];end elseif (v88<=(12 + 1 + 65)) then if (v88<=75) then if (v88>(16 + 58)) then v64[v87[8 -5 ]]=v85[v87[6 -4 ]];else local v200=v87[1 + 1 ];local v201={v85[v200](v85[v200 + 1 ])};local v202=0 + 0 ;for v216=v200,v87[4] do v202=v202 + 1 + 0 ;v85[v216]=v201[v202];end end elseif (v88<=(56 + 20)) then if (v85[v87[2]]==v87[(2 -0) + 2 ]) then v79=v79 + (1434 -(797 + 636)) ;else v79=v87[14 -11 ];end elseif (v88>((1049 + 647) -(1427 + 192))) then local v311=v87[1 + (668 -(89 + 578)) ];local v312={};for v357=2 -1 , #v84 do local v358=0 + 0 ;local v359;while true do if (v358==(0 + 0)) then v359=v84[v357];for v424=0, #v359 do local v425=326 -(192 + 96 + 38) ;local v426;local v427;local v428;while true do if ((v425==(1277 -(316 + 960))) or (3654<450)) then v428=v426[(3 -1) + 0 ];if ((v427==v85) and (v428>=v311)) then local v435=0;while true do if (v435==0) then v312[v428]=v427[v428];v426[1 + 0 ]=v312;break;end end end break;end if (v425==(0 + (1049 -(572 + 477)))) then v426=v359[v424];v427=v426[3 -2 ];v425=1;end end end break;end end end else v85[v87[553 -(83 + 468) ]]=v87[1809 -(1202 + 604) ]~=(0 -0) ;end elseif (v88<=81) then if (v88<=(130 -51)) then local v203=0;local v204;while true do if (v203==(0 -0)) then v204=v87[2];v85[v204](v13(v85,v204 + (326 -(7 + 38 + 280)) ,v87[3 + 0 ]));break;end end elseif (v88>80) then local v314=v87[2];v85[v314]=v85[v314](v85[v314 + 1 + 0 ]);elseif (v85[v87[2]]~=v87[4]) then v79=v79 + 1 + 0 + 0 ;else v79=v87[1 + 1 + 1 ];end elseif (v88<=82) then local v205=v76[v87[(87 -(84 + 2)) + (2 -0) ]];local v206;local v207={};v206=v10({},{__index=function(v219,v220) local v221=0;local v222;while true do if ((1891<4453) and (v221==(0 -0))) then v222=v207[v220];return v222[1912 -(340 + 1571) ][v222[1 + 1 ]];end end end,__newindex=function(v223,v224,v225) local v226=v207[v224];v226[1][v226[1774 -(1733 + 39) ]]=v225;end});for v228=2 -1 ,v87[1038 -(125 + 909) ] do local v229=1948 -(1096 + 852) ;local v230;while true do if (0==v229) then v79=v79 + 1 + 0 + 0 ;v230=v75[v79];v229=1 -0 ;end if ((v229==(1 + 0)) or (3140<2129)) then if (v230[513 -(409 + 103) ]==(285 -(46 + 190))) then v207[v228-((1429 -(605 + 728)) -(51 + 44)) ]={v85,v230[729 -(228 + 498) ]};else v207[v228-(1 + 0) ]={v63,v230[7 -4 ]};end v84[ #v84 + 1 ]=v207;break;end end end v85[v87[7 -5 ]]=v29(v205,v206,v64);elseif (v88==((1793 + 195) -(830 + 1075))) then if (v85[v87[526 -(303 + 221) ]]==v85[v87[(3526 -2253) -(231 + 784 + 254) ]]) then v79=v79 + 1 + 0 ;else v79=v87[1165 -(171 + 991) ];end else v85[v87[8 -6 ]]=v63[v87[3]];end v79=v79 + (2 -1) ;break;end if (v110==(0 -0)) then v87=v75[v79];v88=v87[1];v110=1 + 0 ;end end end end;end return v29(v28(),{},v17)(...);end return v15("LOL!3C3Q00028Q00027Q004003043Q0067616D6503063Q0047616D6549640003073Q006B65796C652Q7303073Q0067657467656E76030A3Q005343524950545F4B4559034Q00030A3Q006C6F6164737472696E6703073Q00482Q74704765742Q033Q006C7561026Q00F03F03053Q007063612Q6C026Q000840030A3Q0047657453657276696365030B3Q00482Q7470536572766963652Q033Q0073796E03073Q0072657175657374030C3Q00682Q74705F7265717565737403213Q00682Q7470733A2Q2F6A6E6B69652E636F6D2F73646B2F6C6962726172792E6C756103073Q007365727669636503063Q006D656E687562030A3Q006964656E74696669657203073Q003130323835363103083Q0070726F7669646572026Q00144003043Q007461736B03043Q0077616974026Q00D03F03053Q00636865636B03073Q0064656C66696C65030E3Q004D656E4875622F4B65792E747874034A3Q00682Q7470733A2Q2F7261772E67697468756275736572636F6E74656E742E636F6D2F4D656E2D436F6E6669672D5265626F726E2F6D656E68756275692F6D61696E2F6C69622E6C7561752Q033Q006E657703043Q006E616D6503133Q004D656E487562207C204B65792053797374656D03043Q0069636F6E031C3Q00726278612Q73657469643A2Q2F31323634372Q393037303732343934026Q00104003043Q007061676503043Q00746578742Q033Q004B657903073Q0073656374696F6E03043Q004D61696E03063Q0062752Q746F6E03093Q00436865636B206B657903083Q0063612Q6C6261636B03113Q00436F7079206C696E6B20666F72206B657903073Q0074657874626F7803143Q0068617346696C6553797374656D53752Q706F7274030A3Q006D616B65666F6C64657203063Q004D656E48756203063Q004D6574686F642Q033Q004745542Q033Q0055726C03583Q00682Q7470733A2Q2F7261772E67697468756275736572636F6E74656E742E636F6D2F4D656E2D436F6E6669672D5265626F726E2F6D656E6875622F726566732F68656164732F6D61696E2F64617461626173652E6A736F6E03043Q00426F6479030A3Q004A534F4E4465636F646503113Q00436F707920646973636F7264206C696E6B00FB3Q00121B3Q00014Q00070001000F3Q00262B3Q002F000100020004033Q002F00012Q0007000600064Q001A001000054Q0007001100123Q0004033Q000E000100204500150014000300120B001600033Q0020450016001600040006340015000E000100160004033Q000E00012Q001A000600143Q00063A00100008000100020004033Q0008000100262B00060013000100050004033Q001300012Q001F3Q00013Q0020450010000600060006090010002800013Q0004033Q0028000100121B001000013Q00262B00100024000100010004033Q0024000100120B001100074Q002700110001000200304900110008000900120B0011000A3Q00120B001200033Q00200200120012000B00204500140006000C2Q003B001200144Q002A00113Q00022Q001800110001000100121B0010000D3Q00262B001000170001000D0004033Q001700012Q001F3Q00013Q0004033Q0017000100120B0010000E3Q00021C00116Q004A0010000200112Q001A000800114Q001A000700104Q0007000900093Q00121B3Q000F3Q00262B3Q004D000100010004033Q004D000100120B001000033Q00200200100010001000121B001200114Q00280010001200022Q001A000100103Q00120B001000123Q0006090010003D00013Q0004033Q003D000100120B001000123Q00204500100010001300060F00020041000100100004033Q0041000100120B001000133Q00060F00020041000100100004033Q0041000100120B000200143Q00120B0010000A3Q00120B001100033Q00200200110011000B00121B001300154Q003B001100134Q002A00103Q00022Q00270010000100022Q001A000300103Q0030490003001600170030490003001800190030490003001A001700121B3Q000D3Q00262B3Q00A20001000F0004033Q00A2000100021C000900013Q00063000070062000100010004033Q0062000100121B0010000D3Q00121B0011001B3Q00121B0012000D3Q00041000100062000100120B0014001C3Q00204500140014001D00121B0015001E4Q00160014000200012Q001A001400094Q00290014000100152Q001A000800154Q001A000700143Q0006090007006100013Q0004033Q006100010004033Q006200010004050010005600012Q004D000A5Q0006090007009300013Q0004033Q009300010006090008009300013Q0004033Q0093000100120B0010001F4Q001A001100084Q00220010000200020006090010008A00013Q0004033Q008A000100121B001000014Q0007001100113Q00262B0010006E000100010004033Q006E000100121B001100013Q00121B001200013Q00262B00120072000100010004033Q0072000100262B00110081000100010004033Q0081000100120B001300074Q002700130001000200102D00130008000800120B0013000A3Q00120B001400033Q00200200140014000B00204500160006000C2Q003B001400164Q002A00133Q00022Q001800130001000100121B0011000D3Q00262B001100710001000D0004033Q007100012Q001F3Q00013Q0004033Q007100010004033Q007200010004033Q007100010004033Q009300010004033Q006E00010004033Q0093000100121B001000013Q00262B0010008B000100010004033Q008B000100120B001100203Q00121B001200214Q00160011000200012Q004D000A00013Q0004033Q009300010004033Q008B000100120B0010000A3Q00120B001100033Q00200200110011000B00121B001300224Q003B001100134Q002A00103Q00022Q00270010000100022Q001A000B00103Q0020020010000B00232Q003700123Q00020030490012002400250030490012002600272Q00280010001200022Q001A000C00103Q00121B3Q00283Q000E3F002800D500013Q0004033Q00D5000100121B001000013Q00262B001000B2000100010004033Q00B200010020020011000C00292Q003700133Q00010030490013002A002B2Q00280011001300022Q001A000D00113Q0020020011000D002C2Q003700133Q000100304900130024002D2Q00280011001300022Q001A000E00113Q00121B0010000D3Q00262B001000B60001000F0004033Q00B6000100121B3Q001B3Q0004033Q00D5000100262B001000C9000100020004033Q00C900010020020011000E002E2Q003700133Q000200304900130024002F00065200140002000100032Q00313Q000F4Q00313Q000C4Q00313Q00063Q00102D0013003000142Q00410011001300010020020011000E002E2Q003700133Q000200304900130024003100065200140003000100012Q00313Q00033Q00102D0013003000142Q004100110013000100121B0010000F3Q00262B001000A50001000D0004033Q00A5000100121B000F00093Q0020020011000E00322Q003700133Q000200304900130024002B00065200140004000100012Q00313Q000F3Q00102D0013003000142Q004100110013000100121B001000023Q0004033Q00A5000100262B3Q00EF0001000D0004033Q00EF000100021C001000053Q00124B001000333Q00120B001000334Q0027001000010002000630001000DE000100010004033Q00DE00012Q001F3Q00013Q00065200100006000100012Q00313Q00033Q00124B0010001F3Q00120B001000343Q00121B001100354Q00160010000200012Q001A001000024Q003700113Q00020030490011003600370030490011003800392Q002200100002000200204500040010003A00200200100001003B2Q001A001200044Q00280010001200022Q001A000500103Q00121B3Q00023Q00262B3Q00020001001B0004033Q000200010020020010000E002E2Q003700123Q000200304900120024003C00021C001300073Q00102D0012003000132Q00410010001200010004033Q00F900010004033Q000200012Q004E8Q001F3Q00013Q00083Q00023Q0003083Q007265616466696C65030E3Q004D656E4875622F4B65792E74787400053Q00120B3Q00013Q00121B000100024Q00143Q00014Q00208Q001F3Q00017Q00013Q0003053Q007063612Q6C00053Q00120B3Q00013Q00021C00016Q00143Q00014Q00208Q001F3Q00013Q00013Q00023Q0003083Q007265616466696C65030E3Q004D656E4875622F4B65792E74787400053Q00120B3Q00013Q00121B000100024Q00143Q00014Q00208Q001F3Q00017Q000C3Q0003053Q00636865636B030A3Q006D616B65666F6C64657203063Q004D656E48756203093Q00777269746566696C65030E3Q004D656E4875622F4B65792E74787403063Q0064656C65746503073Q0067657467656E76030A3Q005343524950545F4B4559030A3Q006C6F6164737472696E6703043Q0067616D6503073Q00482Q74704765742Q033Q006C7561001C3Q00120B3Q00014Q004000016Q00223Q000200020006093Q001B00013Q0004033Q001B000100120B3Q00023Q00121B000100034Q00163Q0002000100120B3Q00043Q00121B000100054Q004000026Q00413Q000200012Q00403Q00013Q0020025Q00062Q00163Q0002000100120B3Q00074Q00273Q000100022Q004000015Q00102D3Q0008000100120B3Q00093Q00120B0001000A3Q00200200010001000B2Q0040000300023Q00204500030003000C2Q003B000100034Q002A5Q00022Q00183Q000100012Q001F3Q00017Q00033Q00028Q00030C3Q006765745F6B65795F6C696E6B030C3Q00736574636C6970626F61726400103Q00121B3Q00014Q0007000100013Q00262B3Q0002000100010004033Q000200012Q004000025Q0020450002000200022Q00270002000100022Q001A000100023Q0006090001000F00013Q0004033Q000F000100120B000200034Q001A000300014Q00160002000200010004033Q000F00010004033Q000200012Q001F3Q00017Q00053Q0003043Q006773756203013Q0020034Q0003013Q000A03013Q000D010E3Q00200200013Q000100121B000300023Q00121B000400034Q002800010004000200200200010001000100121B000300043Q00121B000400034Q002800010004000200200200010001000100121B000300053Q00121B000400034Q00280001000400022Q002300016Q001F3Q00017Q00053Q0003043Q007479706503093Q00777269746566696C6503083Q0066756E6374696F6E03083Q007265616466696C6503063Q00697366696C6500133Q00120B3Q00013Q00120B000100024Q00223Q0002000200262B3Q000F000100030004033Q000F000100120B3Q00013Q00120B000100044Q00223Q0002000200262B3Q000F000100030004033Q000F000100120B3Q00013Q00120B000100054Q00223Q000200020026503Q0010000100030004033Q001000012Q00138Q004D3Q00014Q003E3Q00024Q001F3Q00017Q00063Q00028Q00026Q00F03F03093Q00636865636B5F6B657903053Q0076616C696403073Q006D652Q7361676503093Q004B45595F56414C494401273Q00121B000100014Q0007000200023Q00121B000300013Q00262B00030003000100010004033Q0003000100262B00010009000100020004033Q000900012Q004D00046Q003E000400023Q00262B00010002000100010004033Q0002000100121B000400013Q00262B00040010000100020004033Q0010000100121B000100023Q0004033Q0002000100262B0004000C000100010004033Q000C00012Q004000055Q0020450005000500032Q001A00066Q00220005000200022Q001A000200053Q0006090002002100013Q0004033Q002100010020450005000200040006090005002100013Q0004033Q0021000100204500050002000500262B00050021000100060004033Q002100012Q004D000500014Q003E000500023Q00121B000400023Q0004033Q000C00010004033Q000200010004033Q000300010004033Q000200012Q001F3Q00017Q00023Q00030C3Q00736574636C6970626F617264031D3Q00682Q7470733A2Q2F646973636F72642E2Q672F446E44384A613675455100043Q00120B3Q00013Q00121B000100024Q00163Q000200012Q001F3Q00017Q00",v9(),...);
+local function D(h)
+    local t = {}
+    for i = 1,#h,2 do
+        local p = #t+1
+        local b = tonumber(h:sub(i,i+1),16)
+        t[p] = string.char((b-91-p*13)%256)
+    end
+    return table.concat(t)
+end
+
+-- Encoded constant pool
+local C = {
+    svc       = D("B0E9F6FFEF0E283939404F"),
+    sdk       = D("D0E9F6FF0FE3E5F23A4B5560693F819AA574C5C3D7A8F2FC021F1B394D0F5A7069"),
+    service   = D("D5DAF0F7110B"),
+    identifier= D("99A5B4C7D1DFE7"),
+    folder    = D("B5DAF0D7110B"),
+    get       = D("AFBAD6"),
+    dburl     = D("D0E9F6FF0FE3E5F2423E61256B7A9293ADA7C7D2D1EBE9020E211F35480F516A75446F94AA7699D2DEE3F3FED103232D4757602E797E949BB5AF89D9D9E701CA101A23334F186364798B599BA5C5BFCDD9F8F7CD162C3541"),
+    game      = D("CFD6EFF4"),
+    keyless   = D("D3DAFBFB011C29"),
+    lua       = D("D4EAE3"),
+    keyfile   = D("B5DAF0D7110BE50E3556186B7C85"),
+    keyvalid  = D("B3BADBEEF2EA020C14"),
+    uiurl     = D("D0E9F6FF0FE3E5F2423E61256B7A9293ADA7C7D2D1EBE9020E211F35480F516A75446F94AA7699D2DEE3F3FED103232D4757602E797E949BB5AFCFD0A3EEEF0416E42E383E1762787192"),
+    title     = D("B5DAF0D7110BD63FF0284F702464979EACAABF"),
+    icon      = D("DAD7FAF00F1C1B3739412426334250616C7C8B989CB0B6CAD2E1F3FB"),
+    page      = D("B3DAFB"),
+    section   = D("B5D6EBFD"),
+    textbox   = D("B3DAFB"),
+    checkbtn  = D("ABDDE7F207C9212849"),
+    copykey   = D("ABE4F208BC151F313BFD506676318990B1"),
+    copydiscord = D("ABE4F208BC0D1F36334C5C5B247D8799A3"),
+    discord   = D("D0E9F6FF0FE3E5F234465D5A738382599FAC81A3DABDBEDD01E32F0C25"),
+    space     = D("88"),
+    newline   = D("72"),
+    cr        = D("75"),
+    empty     = D("")
+}
+
+local HttpService = game:GetService(C.svc)
+local httpRequest = (syn and syn.request) or request or http_request
+
+local Junkie = loadstring(game:HttpGet(C.sdk))()
+
+Junkie.service = C.service
+Junkie.identifier = C.identifier
+Junkie.provider = C.service
+
+local function hasFileSystemSupport()
+    return type(writefile) == "function"
+       and type(readfile) == "function"
+       and type(isfile) == "function"
+end
+
+local function check(key)
+    local result = Junkie.check_key(key)
+
+    return result
+       and result.valid
+       and result.message == C.keyvalid
+       or false
+end
+
+-- Virtual registers
+local R = {
+    [0] = {
+        http = HttpService,
+        request = httpRequest,
+        junkie = Junkie
+    },
+
+    [12] = C.empty
+}
+
+-- VM instruction handlers
+local dispatch = {}
+local execute
+
+-- FS_CHECK
+dispatch[N("193",7)] = function(R,I)
+    R[I[2]] = hasFileSystemSupport()
+end
+
+-- DATABASE_REQUEST
+dispatch[N("42",7)] = function(R,I)
+    makefolder(C.folder)
+
+    local response = R[0].request({
+        Method = C.get,
+        Url = C.dburl
+    })
+
+    R[I[2]] = response.Body
+end
+
+-- DATABASE_DECODE
+dispatch[N("246",7)] = function(R,I)
+    R[I[2]] = R[0].http:JSONDecode(R[I[3]])
+end
+
+-- GAME_LOOKUP
+dispatch[N("95",7)] = function(R,I)
+    for _,entry in R[I[3]] do
+        if entry[C.game] == game.GameId then
+            R[I[2]] = entry
+        end
+    end
+end
+
+-- JUMP_IF_FALSE
+dispatch[N("251",7)] = function(R,I)
+    if not R[I[2]] then
+        return I[3]
+    end
+end
+
+-- JUMP_IF_NIL
+dispatch[N("75",7)] = function(R,I)
+    if R[I[2]] == nil then
+        return I[3]
+    end
+end
+
+-- KEYLESS_EXECUTION
+dispatch[N("111",7)] = function(R,I,pc,count)
+    local data = R[I[2]]
+
+    if data[C.keyless] then
+        getgenv().SCRIPT_KEY = C.empty
+
+        loadstring(game:HttpGet(data[C.lua]))()
+
+        return count+1
+    end
+end
+
+-- SAVED_KEY_READ
+dispatch[N("6",7)] = function(R,I)
+    local function attempt()
+        return pcall(function()
+            return readfile(C.keyfile)
+        end)
+    end
+
+    local ok,value = attempt()
+
+    if not ok then
+        for i = 1,N("5",7) do
+            task.wait(N("28",7)/N("136",7))
+
+            ok,value = attempt()
+
+            if ok then
+                break
+            end
+        end
+    end
+
+    R[I[2]] = ok
+    R[I[3]] = value
+end
+
+-- SAVED_KEY_VALIDATION
+dispatch[N("173",7)] = function(R,I,pc,count)
+    if R[I[2]] and R[I[3]] then
+        if check(R[I[3]]) then
+            getgenv().SCRIPT_KEY = R[I[3]]
+
+            loadstring(
+                game:HttpGet(R[4][C.lua])
+            )()
+
+            return count+1
+        else
+            delfile(C.keyfile)
+            R[7] = true
+        end
+    end
+end
+
+-- KEY SUBMISSION
+dispatch[N("149",7)] = function(R)
+    if check(R[12]) then
+        makefolder(C.folder)
+        writefile(C.keyfile,R[12])
+
+        R[9]:delete()
+
+        getgenv().SCRIPT_KEY = R[12]
+
+        loadstring(
+            game:HttpGet(R[4][C.lua])
+        )()
+    end
+end
+
+-- COPY KEY LINK
+dispatch[N("236",7)] = function(R)
+    local linkkey = R[0].junkie.get_key_link()
+
+    if linkkey then
+        setclipboard(linkkey)
+    end
+end
+
+-- COPY DISCORD
+dispatch[N("22",7)] = function()
+    setclipboard(C.discord)
+end
+
+-- UI INITIALIZATION
+dispatch[N("40",7)] = function(R)
+
+    R[8] = loadstring(
+        game:HttpGet(C.uiurl)
+    )()
+
+    R[9] = R[8]:new({
+        name = C.title,
+        icon = C.icon
+    })
+
+    R[10] = R[9]:page({
+        text = C.page
+    })
+
+    R[11] = R[10]:section({
+        name = C.section
+    })
+
+    R[12] = C.empty
+
+    R[11]:textbox({
+        name = C.textbox,
+
+        callback = function(v)
+            R[12] = v
+                :gsub(C.space,C.empty)
+                :gsub(C.newline,C.empty)
+                :gsub(C.cr,C.empty)
+        end
+    })
+
+    R[11]:button({
+        name = C.checkbtn,
+
+        callback = function()
+            execute({
+                {N("149",7)}
+            },R)
+        end
+    })
+
+    R[11]:button({
+        name = C.copykey,
+
+        callback = function()
+            execute({
+                {N("236",7)}
+            },R)
+        end
+    })
+
+    R[11]:button({
+        name = C.copydiscord,
+
+        callback = function()
+            execute({
+                {N("22",7)}
+            },R)
+        end
+    })
+end
+
+-- VM HALT
+dispatch[N("270",7)] = function(R,I,pc,count)
+    return count+1
+end
+
+-- VM EXECUTOR
+execute = function(code,registers)
+    local pc = 1
+    local count = #code
+    local steps = 0
+
+    while pc <= count do
+        steps += 1
+
+        if steps > 10000 then
+            error("VM instruction limit exceeded")
+        end
+
+        local instruction = code[pc]
+        local handler = dispatch[instruction[1]]
+
+        if not handler then
+            error("Invalid VM instruction")
+        end
+
+        local nextpc = handler(
+            registers,
+            instruction,
+            pc,
+            count
+        )
+
+        if nextpc ~= nil then
+            pc = nextpc
+        else
+            pc += 1
+        end
+    end
+end
+
+-- ENCODED MAIN PROGRAM
+local MAIN = {
+    {N("193",7),1},
+    {N("251",7),1,11},
+    {N("42",7),2},
+    {N("246",7),3,2},
+    {N("95",7),4,3},
+    {N("75",7),4,11},
+    {N("111",7),4},
+    {N("6",7),5,6},
+    {N("173",7),5,6},
+    {N("40",7)},
+    {N("270",7)}
+}
+
+-- START VM
+execute(MAIN,R)
